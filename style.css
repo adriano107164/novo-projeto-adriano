@@ -15,11 +15,12 @@ img  {
     display: block;
     margin: 20px auto;
 }
-.frase {
-    text-align: center;
+p.frase {
+    text-align: center !important;
     front-size:18px;
     color: #003366;
     margin: 20px auto;
     width:100%;
     display: block;
+    box-sizing: border-box;
 }
